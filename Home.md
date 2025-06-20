@@ -1,0 +1,1 @@
+So... Not exactly sure why I decided to start up a wiki, nor what I'm going to put here, but I may as well try explain things no?
